@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Bocce">
+  <rect width="320" height="180" fill="#e3c98f"/>
+  <g fill="#d6b977" opacity=".7"><circle cx="40" cy="40" r="2"/><circle cx="90" cy="130" r="2"/><circle cx="170" cy="30" r="1.6"/><circle cx="260" cy="150" r="2"/><circle cx="290" cy="60" r="1.6"/><circle cx="130" cy="90" r="1.4"/><circle cx="220" cy="100" r="1.8"/></g>
+  <rect x="0" y="0" width="320" height="14" fill="#7a4f2a"/><rect x="0" y="166" width="320" height="14" fill="#7a4f2a"/>
+  <g>
+    <ellipse cx="164" cy="104" rx="9" ry="3" fill="#000" opacity=".18"/><circle cx="162" cy="96" r="8" fill="#f6f1e7" stroke="#b9ad93"/>
+    <ellipse cx="114" cy="122" rx="24" ry="6" fill="#000" opacity=".2"/><circle cx="110" cy="100" r="22" fill="#b23a48"/>
+    <path d="M92 92q18-10 36 0M92 108q18 10 36 0" fill="none" stroke="#7d2230" stroke-width="2"/>
+    <circle cx="103" cy="92" r="5" fill="#fff" opacity=".35"/>
+    <ellipse cx="214" cy="132" rx="24" ry="6" fill="#000" opacity=".2"/><circle cx="210" cy="110" r="22" fill="#1d6f8a"/>
+    <path d="M192 102q18-10 36 0M192 118q18 10 36 0" fill="none" stroke="#114a5d" stroke-width="2"/>
+    <circle cx="203" cy="102" r="5" fill="#fff" opacity=".35"/>
+    <ellipse cx="248" cy="74" rx="22" ry="5" fill="#000" opacity=".2"/><circle cx="244" cy="54" r="20" fill="#b23a48"/>
+    <path d="M228 47q16-9 32 0M228 61q16 9 32 0" fill="none" stroke="#7d2230" stroke-width="2"/>
+  </g>
+  <path d="M40 150q40-30 70-50" fill="none" stroke="#9c7b45" stroke-width="2" stroke-dasharray="3 6"/>
+</svg>

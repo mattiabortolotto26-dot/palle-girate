@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Calcio">
+  <rect width="320" height="180" fill="#2f7d4f"/>
+  <g fill="#2a7347"><rect x="0" width="40" height="180"/><rect x="80" width="40" height="180"/><rect x="160" width="40" height="180"/><rect x="240" width="40" height="180"/></g>
+  <g fill="none" stroke="#e9f3ea" stroke-width="3" opacity=".9">
+    <rect x="12" y="12" width="296" height="156"/><line x1="160" y1="12" x2="160" y2="168"/>
+    <circle cx="160" cy="90" r="30"/><rect x="12" y="52" width="38" height="76"/><rect x="270" y="52" width="38" height="76"/>
+  </g>
+  <g transform="translate(206 104)">
+    <ellipse cx="4" cy="34" rx="28" ry="6" fill="#000" opacity=".2"/>
+    <circle r="30" fill="#fff" stroke="#1b1f1d" stroke-width="2"/>
+    <polygon points="0,-11 10.5,-3.4 6.5,8.9 -6.5,8.9 -10.5,-3.4" fill="#1b1f1d"/>
+    <path d="M0-11V-29M10.5-3.4L27-9M6.5 8.9L16 24M-6.5 8.9L-16 24M-10.5-3.4L-27-9" stroke="#1b1f1d" stroke-width="2"/>
+    <path d="M-9-28l9 0 7 5-5 6M27-9l2 10-6 9M16 24l-10 5-6-3M-16 24l-8-6 0-8M-27-9l3-9 9-4" fill="#1b1f1d" opacity=".85"/>
+  </g>
+</svg>

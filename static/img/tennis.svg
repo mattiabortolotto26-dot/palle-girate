@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" role="img" aria-label="Tennis">
+  <rect width="320" height="180" fill="#c8553d"/>
+  <g fill="none" stroke="#fbeee6" stroke-width="3">
+    <rect x="20" y="16" width="280" height="148"/><line x1="20" y1="34" x2="300" y2="34"/><line x1="20" y1="146" x2="300" y2="146"/>
+    <line x1="90" y1="34" x2="90" y2="146"/><line x1="230" y1="34" x2="230" y2="146"/><line x1="90" y1="90" x2="230" y2="90"/>
+  </g>
+  <line x1="160" y1="10" x2="160" y2="170" stroke="#3a2a22" stroke-width="5"/>
+  <g transform="translate(110 96) rotate(-35)">
+    <ellipse rx="26" ry="34" fill="none" stroke="#1d3557" stroke-width="7"/>
+    <g stroke="#1d3557" stroke-width="1.4" opacity=".7"><path d="M-18-24V24M-9-31V31M0-34V34M9-31V31M18-24V24M-24-12H24M-26 0H26M-24 12H24M-18 24H18"/></g>
+    <rect x="-5" y="34" width="10" height="44" rx="4" fill="#1d3557"/>
+  </g>
+  <g transform="translate(218 70)">
+    <ellipse cx="3" cy="62" rx="14" ry="4" fill="#000" opacity=".18"/>
+    <circle r="17" fill="#d7e84a" stroke="#a9b829" stroke-width="1.5"/>
+    <path d="M-15-8C-5-2-5 6-15 9M15-9C5-3 5 5 15 8" fill="none" stroke="#fff" stroke-width="2.5"/>
+  </g>
+</svg>

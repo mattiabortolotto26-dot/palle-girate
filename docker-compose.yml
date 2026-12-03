@@ -1,0 +1,33 @@
+services:
+  db:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: pallegirate
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-pallegirate}
+      POSTGRES_DB: pallegirate
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U pallegirate -d pallegirate"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    ports:
+      - "5432:5432"   # utile per i test in locale; togliere in produzione
+
+  app:
+    build: .
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgresql://pallegirate:${POSTGRES_PASSWORD:-pallegirate}@db:5432/pallegirate
+      SEED_DEMO: ${SEED_DEMO:-1}
+      PASSWORD_PEPPER: ${PASSWORD_PEPPER:-cambia-questo-segreto}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:-http://localhost:8000}
+    ports:
+      - "8000:8000"
+
+volumes:
+  pgdata:
